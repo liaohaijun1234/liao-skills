@@ -1,0 +1,18 @@
+{
+  "_说明": "liao-expense 触发语义配置。positive = description 声称处理的领域概念; negative = description 明确排除的近邻概念(命中应降权)。用于 trigger_eval 评估路由质量。",
+  "positive_concepts": {
+    "email_fetch": { "weight": 1.0, "phrases": ["qq邮箱", "抓取", "imap", "邮件", "附件"] },
+    "invoice": { "weight": 1.0, "phrases": ["发票", "火车票", "滴滴", "打车", "pdf"] },
+    "reimbursement": { "weight": 1.0, "phrases": ["报销", "差旅", "补助", "出差"] },
+    "excel_template": { "weight": 0.8, "phrases": ["excel", "模板", "报销单", "xlsx"] },
+    "tax_credit": { "weight": 0.8, "phrases": ["进项税", "抵扣", "税额", "可抵扣"] },
+    "round_trip": { "weight": 0.8, "phrases": ["往返", "闭环", "沈阳", "北京", "去程", "返程"] }
+  },
+  "negative_concepts": {
+    "vat_special": { "weight": 1.0, "exclusive": true, "phrases": ["增值税专票", "专票认证", "抵扣申报"] },
+    "submit_system": { "weight": 1.0, "exclusive": true, "phrases": ["报销系统", "提交报销", "提交到系统"] },
+    "other_invoice_type": { "weight": 1.0, "exclusive": true, "phrases": ["酒店", "机票", "餐饮", "住宿"] },
+    "other_route": { "weight": 0.8, "exclusive": true, "phrases": ["上海", "广州", "深圳", "成都"] }
+  },
+  "fallback_positive_concepts": ["invoice", "reimbursement"]
+}

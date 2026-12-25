@@ -1,0 +1,32 @@
+{
+  "name": "liao-expense",
+  "version": "0.1.0",
+  "description": "差旅报销自动化 Skill - 从 QQ 邮箱抓取发票，自动解析并生成报销单",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "all": "node index.js"
+  },
+  "keywords": [
+    "expense",
+    "invoice",
+    "报销",
+    "发票",
+    "火车票",
+    "滴滴"
+  ],
+  "author": "Yao Expense Team",
+  "license": "MIT",
+  "dependencies": {
+    "imap": "^0.8.19",
+    "mailparser": "^3.7.1",
+    "pdf-parse": "^1.1.1",
+    "xlsx": "^0.18.5",
+    "decompress": "^4.2.1",
+    "decompress-unzip": "^4.0.1",
+    "axios": "^1.7.0",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.0",
+    "iconv-lite": "^0.6.3"
+  }
+}

@@ -1,0 +1,19 @@
+# 依赖
+node_modules/
+
+# 凭证 / 环境变量（切勿提交）
+.env
+.env.*
+
+# 运行产物
+outputs/
+_temp/
+
+# 门禁生成产物（可随时重跑 yao 脚本重新生成，不入库避免噪声 diff）
+reports/security_trust_report.*
+reports/compiled_targets.*
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+*.log

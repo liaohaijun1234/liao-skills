@@ -1,0 +1,21 @@
+{
+  "recommended_threshold": 0.48,
+  "_说明": "trigger_eval 用例: 评估 SKILL.md description 能否正确路由。正例=应触发 liao-expense 的报销场景; 反例=无关任务; 近邻=似是而非(发票/邮件/Excel 但非本 skill 职责)。semantic_config 见同目录 semantic_config.json。",
+  "should_trigger": [
+    { "family": "core", "text": "帮我把上个月出差沈阳北京的火车票和滴滴打车发票从QQ邮箱抓出来,算一下能报销多少,填进报销单" },
+    { "family": "core", "text": "处理6月的差旅报销,火车票滴滴发票都在邮箱里,要生成进项税抵扣明细" },
+    { "family": "core", "text": "上个月去北京出差的火车票和回来的票都在邮箱,帮我算报销填模板" },
+    { "family": "core", "text": "这个月沈阳北京往返的火车票,帮我归档并计算出差补助" }
+  ],
+  "should_not_trigger": [
+    { "family": "irrelevant", "text": "帮我写一个React组件实现拖拽排序" },
+    { "family": "irrelevant", "text": "今天天气怎么样" },
+    { "family": "irrelevant", "text": "解释一下闭包的概念" }
+  ],
+  "near_neighbor": [
+    { "family": "exclude-other-invoice", "text": "帮我认证增值税专用发票并做抵扣申报" },
+    { "family": "exclude-other-expense", "text": "帮我把酒店和机票发票整理报销" },
+    { "family": "exclude-submit", "text": "帮我把报销单提交到公司的报销系统" },
+    { "family": "exclude-route", "text": "上海到广州的火车票帮我报销" }
+  ]
+}
