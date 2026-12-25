@@ -36,7 +36,7 @@
 ```javascript
 // 1. 邮件搜索条件: SINCE 当月1日 AND BEFORE 下月1日 (IMAP 端按月过滤)
 //    ⚠ BEFORE 必须用下月1日, 不能用当月最后一天 (BEFORE 是"严格早于当天"且只精确到日,
-//      用当月最后一天会漏掉最后一天; 2026-07 实测 BEFORE 06-30 返回0, BEFORE 07-01 返回3)
+//      用当月最后一天会漏掉最后一天; 2026-07 实测 BEFORE 06-30 返回 0, BEFORE 07-01 返回目标月全部邮件)
 const searchCriteria = [
   ['SINCE', monthFirstDay],       // 当月1日
   ['BEFORE', nextMonthFirstDay],  // 下月1日

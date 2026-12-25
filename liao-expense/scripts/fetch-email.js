@@ -38,7 +38,7 @@ const SEARCH_KEYWORDS = [
 // 解析月份参数为 IMAP 搜索日期范围
 // 用 SINCE 当月1日 AND BEFORE 下月1日 覆盖当月整天（含最后一天）
 // ⚠ IMAP BEFORE 是"严格早于当天"且只精确到日: BEFORE <当月最后一天> 会漏掉最后一天,
-//   必须用 BEFORE <下月1日> (2026-07 实测: BEFORE 06-30 返回 0, BEFORE 07-01 返回 3)
+//   必须用 BEFORE <下月1日> (2026-07 实测: BEFORE 06-30 返回 0, BEFORE 07-01 返回目标月全部邮件)
 function parseMonth(monthStr) {
   const [year, month] = monthStr.split('-').map(Number);
   const sinceDate = new Date(year, month - 1, 1);  // 当月1日
