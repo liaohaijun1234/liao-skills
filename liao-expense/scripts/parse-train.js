@@ -24,7 +24,7 @@ function normalizeDate(dateStr) {
 // 从文件名提取日期
 function extractDateFromFilename(filePath) {
   const filename = path.basename(filePath);
-  // 匹配：火车票2026年05月31日.pdf
+  // 匹配：火车票2026年01月01日.pdf（示例文件名）
   const match = filename.match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);
   if (match) {
     const [, y, m, d] = match;
@@ -92,7 +92,7 @@ function extractInvoiceDate(text) {
 
 // 提取金额
 function extractPrice(text, filePath) {
-  // 从文件名提取：火车票2026年05月31日_355元.pdf 这种格式
+  // 从文件名提取：火车票2026年01月01日_100元.pdf 这种格式（示例文件名）
   const filename = path.basename(filePath);
   const filenameMatch = filename.match(/_(\d+(\.\d{1,2})?)元/);
   if (filenameMatch) {
@@ -101,7 +101,7 @@ function extractPrice(text, filePath) {
 
   // 从文本提取
   const patterns = [
-    /[:：]\s*(\d+\.\d{2})/, // 匹配 :355.00
+    /[:：]\s*(\d+\.\d{2})/, // 匹配 :100.00
     /[¥￥]\s*(\d+\.?\d*)/,
     /(\d+\.?\d*)\s*元/,
     /票价\D*(\d+\.?\d*)/,

@@ -84,7 +84,7 @@ async function parseOfdTrain(ofdPath) {
 
 /**
  * 为图片型 PDF 寻找同目录的 OFD 兄弟文件：
- * 1. 同名 .ofd（如 26219153885002400649.pdf ↔ 26219153885002400649.ofd）
+ * 1. 同名 .ofd（如 <发票号>.pdf ↔ <发票号>.ofd）
  * 2. PDF 文件名中的 20 位发票号对应 <发票号>.ofd（如 mail_165_2611...pdf ↔ 2611...ofd）
  */
 function findOfdForPdf(pdfPath) {

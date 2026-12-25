@@ -34,7 +34,7 @@
 
 - **修复前**：`fetch-email.js:58` `tlsOptions: { rejectUnauthorized: false }`--IMAP 禁用 TLS 证书验证，中间人攻击风险。trust_check 完全没抓到（不认 `imap`/`tlsOptions`）。
 - **修复后**：`rejectUnauthorized: true`，恢复 QQ 邮箱 IMAP 证书校验。
-- **验证**：实测 `rejectUnauthorized:true` 能正常连接 QQ 邮箱（QQ 用正规 CA 证书，无需禁用）；e2e `--month 2026-06` 抓 3 封、闭环 1 次、税 ¥65.04，功能未受影响。
+- **验证**：实测 `rejectUnauthorized:true` 能正常连接 QQ 邮箱（QQ 用正规 CA 证书，无需禁用）；e2e `--month 2026-06` 抓 3 封、闭环 1 次、税 ¥52.54（示例值），功能未受影响。
 - `debug-june.js`（第一轮已删）曾有同样问题，已随删除消除。
 
 ### 文件写入

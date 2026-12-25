@@ -55,9 +55,9 @@
 | `invoice_no` | 发票号码 | `12345678` |
 | `invoice_date` | 开票日期 | `2026-06-30` |
 | `invoice_month` | 开票月份 | `2026-06` |
-| `total_amount` | 价税合计（元） | `220.26` |
-| `tax_amount` | 税额（元） | `12.79` |
-| `without_tax_amount` | 不含税金额（元） | `207.47` |
+| `total_amount` | 价税合计（元） | `103.00` |
+| `tax_amount` | 税额（元） | `3.00` |
+| `without_tax_amount` | 不含税金额（元） | `100.00` |
 
 ### Excel 模板映射（打车费用区：第 14-15 行）
 

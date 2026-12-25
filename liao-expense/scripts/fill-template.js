@@ -19,7 +19,7 @@ function dateToExcelSerial(dateStr) {
   if (!dateStr) return '';
   const [y, m, d] = dateStr.split('-').map(Number);
   if (!y || !m || !d) return '';
-  // 统一用本地日期构造, 避免 UTC 字符串(new Date('2026-05-31'))与本地基准混用
+  // 统一用本地日期构造, 避免 UTC 字符串(new Date('2026-01-01'))与本地基准混用
   // 导致负时区(UTC-X)下序列号差1天(中国 UTC+8 恰好 floor 掉不出错, 但移到海外会错)
   const date = new Date(y, m - 1, d);
   const base = new Date(1899, 11, 30); // Excel 1900 基准
